@@ -1,60 +1,114 @@
 This page covers the functionality of *Pixelly*'s internal console command line interface.
 
-# Commands
+# call
 
-## call
-
-`call <script>.lua [args...]`
+`call <script>.lua [<args>...]`
 
 `call` runs a "system" script relative to the current working directory. And passes the following arguments on to that script.
 
-### Example
+## Example
 
 ```
 > call hello.lua Dave
 Hello, Dave!
 ```
 
-## help
+# cd
+
+`cd [<dir>|--reset|-r]`
+
+`cd` Changes the current working directory.
+
+If called without arguments outputs the current working directory.
+
+If called with `--reset` or `-r` the current working directory is reset to the default.
+
+## Example
+
+```
+> cd
+C:\Users\username\AppData\Pixelly\storage
+> cd some_directory
+C:\Users\username\AppData\Pixelly\storage\some_directory
+```
+
+# cls
+
+`cls` Clears the command line screen
+
+# del
+
+`del <file>|(--dir|-d) <dir>`
+
+`del` deletes a file by default.
+
+If `del` is called with `--dir` or `-d` it will delete a directory and all of its contents.
+
+# dir
+
+`dir` shows contents of current working directory
+
+## Example
+
+```
+> dir
+hello.pxly system_script.lua some_directory/
+```
+
+# exit
+
+`exit` Exits *Pixelly*
+
+# help
 
 `help` displays a list of the commands supported by the command line
 
-### Example
+# load
 
-```
-> help
-List of commands:
-- call <script> [args...]
-- cd [dir]
-- cls
-- dir/ls
-- exit
-- help
-- load <cart>
-- new
-- run
-- save [cart]
-- unload
-```
-
-## load
+> **NOTE:** Not yet implemented!
 
 `load <cart>.pxly`
 
 `load` loads a *Pixelly* cartridge file for editing/running.
 
-### Example
+## Example
 
 ```
 > load hello.pxly
 Loaded cartridge 'hello.pxly'
 ```
 
-## run
+# ls
+
+`ls` is an alias for [`dir`](#dir)
+
+# md
+
+`md` is an alias for [`mkdir`](#mkdir).
+
+# mkdir
+
+`mkdir <dir>`
+
+`mkdir` creates a directory.
+
+# new
+
+> **NOTE:** Not yet implemented!
+
+`new` loads a new, unsaved, cartridge into memory.
+
+# rm
+
+`rm` is an alias for [`del`](#del).
+
+# run
+
+> **NOTE:** Not yet implemented!
 
 `run` runs the currently loaded *Pixelly* cartridge.
 
-### Example
+## Example
 
 ```
 > run
@@ -65,47 +119,9 @@ Loaded cartridge 'hello.pxly'
 Running cartridge...
 ```
 
-## dir
+# save
 
-`dir` shows contents of current working directory
-
-### Example
-
-```
-> dir
-hello.pxly system_script.lua some_directory/
-```
-
-## ls
-
-`ls` is an alias for [`dir`](#dir)
-
-## cd
-
-`cd [<directory>]`
-
-`cd` Changes the current working directory.
-
-If called without arguments outputs the current working directory.
-
-### Example
-
-```
-> cd
-C:\Users\username\AppData\Pixelly\storage
-> cd some_directory
-C:\Users\username\AppData\Pixelly\storage\some_directory
-```
-
-## cls
-
-`cls` Clears the command line screen
-
-## exit
-
-`exit` Exits *Pixelly*
-
-## save
+> **NOTE:** Not yet implemented!
 
 `save [cartridge]`
 
@@ -113,10 +129,8 @@ C:\Users\username\AppData\Pixelly\storage\some_directory
 
 `save` without arguments, save the currently loaded cartridge to the file it was loaded from.
 
-## new
+# unload
 
-`new` loads a new, unsaved, cartridge into memory.
-
-## unload
+> **NOTE:** Not yet implemented!
 
 `unload` unloads the currently loaded cartridge from memory.
