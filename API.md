@@ -1,8 +1,8 @@
-Something that makes *Pixelly* somewhat unique is it can have both system scripts that can be used for various development tasks... like extending the functionality of the internal command line. It also has the normal concept of "cartridges" that will be used for playing games.
+Something that makes *draxel-0* somewhat unique is it can have both system scripts that can be used for various development tasks... like extending the functionality of the internal command line. It also has the normal concept of "cartridges" that will be used for playing games.
 
-A large part of the user API is shared between "system" and "cartridge" code. But generally "system" scripts are allowed to do more things... like directly interacting the the OS that *Pixelly* is being ran on. Also, when running in "system" mode each function call invokes some synchronization code with the *Pixelly* which automatically updates the state of the machine while the script is running, which is different than "cartridge" scripts. "Cartridge" scripts are ran through a set of pre-defined callback functions that get called at specific times in *Pixelly*'s execution (much like typical fantasy consoles).
+A large part of the user API is shared between "system" and "cartridge" code. But generally "system" scripts are allowed to do more things... like directly interacting the the OS that *draxel-0* is being ran on. Also, when running in "system" mode each function call invokes some synchronization code with the *draxel-0* which automatically updates the state of the machine while the script is running, which is different than "cartridge" scripts. "Cartridge" scripts are ran through a set of pre-defined callback functions that get called at specific times in *draxel-0*'s execution (much like typical fantasy consoles).
 
-Also, some API's might be added through the boot script (`data/scripts/lua/boot.lua`) that are not embedded directly into *Pixelly*. There is always the chance they might get moved if performance is a concern.
+Also, some API's might be added through the boot script (`data/scripts/lua/boot.lua`) that are not embedded directly into *draxel-0*. There is always the chance they might get moved if performance is a concern.
 
 # **Shared API**
 

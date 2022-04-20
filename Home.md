@@ -1,3 +1,3 @@
-Welcome to the *Pixelly* wiki!
+Welcome to the *draxel-0* wiki!
 
-API documentation can be found [HERE](https://github.com/drako0812/Pixelly/wiki/API)
+API documentation can be found [HERE](https://github.com/drako0812/draxel-0/wiki/API)

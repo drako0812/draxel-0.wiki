@@ -1,4 +1,4 @@
-This page covers the functionality of *Pixelly*'s internal console command line interface.
+This page covers the functionality of *draxel-0*'s internal console command line interface.
 
 # call
 
@@ -27,9 +27,9 @@ If called with `--reset` or `-r` the current working directory is reset to the d
 
 ```
 > cd
-C:\Users\username\AppData\Pixelly\storage
+C:\Users\username\AppData\draxel-0\storage
 > cd some_directory
-C:\Users\username\AppData\Pixelly\storage\some_directory
+C:\Users\username\AppData\draxel-0\storage\some_directory
 ```
 
 # cls
@@ -57,7 +57,7 @@ hello.pxly system_script.lua some_directory/
 
 # exit
 
-`exit` Exits *Pixelly*
+`exit` Exits *draxel-0*
 
 # help
 
@@ -69,7 +69,7 @@ hello.pxly system_script.lua some_directory/
 
 `load <cart>.pxly`
 
-`load` loads a *Pixelly* cartridge file for editing/running.
+`load` loads a *draxel-0* cartridge file for editing/running.
 
 ## Example
 
@@ -106,7 +106,7 @@ Loaded cartridge 'hello.pxly'
 
 > **NOTE:** Not yet implemented!
 
-`run` runs the currently loaded *Pixelly* cartridge.
+`run` runs the currently loaded *draxel-0* cartridge.
 
 ## Example
 
